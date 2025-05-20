@@ -1,6 +1,3 @@
-
-## How to Use
-
 ### Configuring the Discover Lynk II gateway
 #### Jumper Settings
 
