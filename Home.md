@@ -60,7 +60,7 @@ _The instructions below start from a freshly imaged SD card for a Raspberry PI 5
 
 1) From a terminal window, download the install script into your home directory
 
-  ```curl -s -O https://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@raw.githubusercontent.com/ryanpulley/DiscoverAEStoPylontech/refs/heads/main/install.sh```
+  ```curl -s -O https://raw.githubusercontent.com/ryanpulley/DiscoverAEStoPylontech/refs/heads/main/install.sh```
 
 2) Run the install script as the user that you wish to install the service as:
 
