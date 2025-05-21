@@ -86,7 +86,7 @@ _The instructions below start from a freshly imaged SD card for a Raspberry PI 5
 ### Configuring the DiscoverBMS service
 With the installation of the service, a default configuration file is placed in the ~/DiscoverBMS/config directory called BMS2Inverter.yaml.  You can customize this file to meet your needs.   Below is a description of all configuration options:
 
-#### "BMS" section
+"BMS" section
 
 ```
 BMS:
